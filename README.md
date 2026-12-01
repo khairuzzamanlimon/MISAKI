@@ -11,7 +11,7 @@
 
 ## 📖 About MISAKI Bot
 
-MISAKI is a feature-rich Discord music bot designed to provide seamless audio entertainment across multiple servers simultaneously. Built with Python and Discord.py, it offers high-quality music streaming from various platforms with an easy-to-use interface and powerful control features.
+MISAKI is a feature-rich Discord music bot designed to provide seamless audio entertainment across multiple servers simultaneously. Built with Node.js, it offers high-quality music streaming from various platforms with an easy-to-use interface and powerful control features.
 
 ### ✨ Key Features
 
