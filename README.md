@@ -1,8 +1,6 @@
 # 🎵 MISAKI Bot - Old Description
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
-![Python](https://img.shields.io/badge/python-3.10+-brightgreen)
-![Discord.py](https://img.shields.io/badge/discord.py-2.0+-blue)
 ![Status](https://img.shields.io/badge/status-active-success)
 
 **A Powerful High End Music Bot With Advanced Features And Custom-Playlist System And Intuitive Controls.**
